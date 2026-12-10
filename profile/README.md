@@ -22,6 +22,7 @@ An addon for **Create** that turns mob farming into kinetic machinery. Extract s
 ### [Productive Cows](https://github.com/Manny-Minecraft/Productive-Cows)
 
 <a href="https://www.curseforge.com/minecraft/mc-mods/productive-cows"><img src="https://img.shields.io/curseforge/dt/1554716?logo=curseforge&label=&suffix=%20&style=flat&color=242629&labelColor=F16436&logoColor=1C1C1C" alt="CurseForge"></a>
+<a href="https://modrinth.com/mod/productive-cows"><img src="https://img.shields.io/modrinth/dt/productive-cows?logo=modrinth&label=&suffix=%20&style=flat&color=242629&labelColor=5CA424&logoColor=1C1C1C" alt="Modrinth"></a>
 
 A data-driven resource mod: breed Material Cows, milk molten resources and cool them into ingots. Supports Create, Mekanism and the Thermal Series, and new cows can be added with datapacks or KubeJS.
 
